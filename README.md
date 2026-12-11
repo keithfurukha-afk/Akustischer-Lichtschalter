@@ -74,7 +74,6 @@ A 3D-printed case (enclosure) for the board is planned. The CAD files will be in
 
 - Total cost of purchased parts: **€58.95**. The full BOM with links and notes is in [`bom/bom.csv`](bom/bom.csv).
 - The wiring diagram is in [`electronics/`](electronics/).
-- The CAD files for the case (enclosure) will be in [`cad/`](cad/).
 
 ## Wiring
 
@@ -91,10 +90,10 @@ A 3D-printed case (enclosure) for the board is planned. The CAD files will be in
 | GPIO 4 | INMP441 SD |
 | GPIO 12 | 1 kΩ resistor → LED + (long leg) |
 
-**Notes**
-- **L/R to GND** sets the microphone to the left I²S channel.
-- The **100 µF capacitor** sits close to the microphone between 3V3 and GND to smooth its supply. It is polarized: the stripe side goes to GND.
-- Perfboard holes are not connected, so a **ground rail** of solder bridges runs along the board edge and all GND connections go to it.
+Notes:
+- L/R to GND sets the microphone to the left I²S channel.
+- The 100 µF capacitor sits close to the microphone between 3V3 and GND to smooth its supply. It is polarized: the stripe side goes to GND.
+- Perfboard holes are not connected, so a ground rail of solder bridges runs along the board edge and all GND connections go to it.
 - Only the header side of the ESP32-S3 with the 3V3 pin is used.
 - Pins avoided on purpose: GPIO 3 and 46 (boot strapping), GPIO 19 and 20 (USB), GPIO 35–37 (used by the octal PSRAM on the N16R8), GPIO 43 and 44 (serial).
 
@@ -102,10 +101,10 @@ A 3D-printed case (enclosure) for the board is planned. The CAD files will be in
 
 1. The microphone is read in blocks of 256 samples at 16 kHz (16 ms per block).
 2. The 24-bit samples are scaled down and the DC offset is removed.
-3. The peak level of each block is compared to an **adaptive noise floor**, which slowly follows the background noise.
-4. A block counts as a **clap** if its peak is at least 8× the noise floor and above a fixed minimum.
+3. The peak level of each block is compared to an adaptive noise floor, which slowly follows the background noise.
+4. A block counts as a clap if its peak is at least 8× the noise floor and above a fixed minimum.
 5. A 120 ms lockout after each clap ignores echoes.
-6. Two claps **150–700 ms apart** count as a **double clap** and toggle the lights.
+6. Two claps 150–700 ms apart count as a double clap and toggle the lights.
 
 The thresholds are constants at the top of the code and can be tuned with the Serial Plotter (`DEBUG_PLOT = true`).
 
@@ -157,16 +156,16 @@ Print the case from the files in [`cad/`](cad/) (to be added) and mount the boar
 
 ## Problems and lessons learned
 
-- **Unreadable Serial Monitor output:** the ESP32-S3 has two USB ports, and the "USB CDC On Boot" setting must match the port used.
-- **WiFi didn't connect:** the router (FRITZ!Box) had to allow new WiFi devices, with the 2.4 GHz band enabled and WPA2 or WPA2/WPA3 encryption.
-- **Pin headers didn't fit:** the first female headers were stacking headers with 11 mm legs and too little socket depth, so the board was soldered without sockets. Standard headers (8.5 mm socket, ~3 mm legs) are listed in the BOM as an optional alternative.
-- **Board stopped connecting to the PC:** fixed with download mode (hold BOOT, press RESET, release BOOT) and a USB cable that transfers data instead of only charging.
+- The Serial Monitor output was unreadable. The ESP32-S3 has two USB ports, and the "USB CDC On Boot" setting must match the port in use.
+- WiFi didn't connect at first. The router (FRITZ!Box) had to allow new WiFi devices, with the 2.4 GHz band enabled and WPA2 or WPA2/WPA3 encryption.
+- The pin headers didn't fit. The first female headers were stacking headers with 11 mm legs and too little socket depth, so the board was soldered without sockets. Standard headers (8.5 mm socket, ~3 mm legs) are listed in the BOM as an optional alternative.
+- The board stopped connecting to the PC. Download mode (hold BOOT, press RESET, release BOOT) and a data-capable USB cable (the first one could only charge) fixed it.
 
 The full list of problems and design decisions is in [`docs/design-notes.md`](docs/design-notes.md).
 
 ## Next steps
 
-- **3D-printed case (enclosure)** with an opening for the microphone. The CAD files will be in the [`cad/`](cad/) folder, and the design is described in the [design notes](docs/design-notes.md).
+- A 3D-printed case (enclosure) with an opening for the microphone. The CAD files will be in the [`cad/`](cad/) folder, and the design is described in the [design notes](docs/design-notes.md).
 - Photos of the finished board and the case in [`docs/images/`](docs/images/) (the wiring diagram is already in [`electronics/`](electronics/)).
 - Demo video on YouTube.
 
