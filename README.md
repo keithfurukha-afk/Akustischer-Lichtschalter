@@ -4,7 +4,7 @@
 
 ## Finished Project
 
-Photos of the soldered board and the 3D-printed case (enclosure) will be added here.
+The soldered board is shown below. A photo of the 3D-printed case (enclosure) will be added once it is printed.
 
 <div align="center">
 <table>
@@ -13,7 +13,7 @@ Photos of the soldered board and the 3D-printed case (enclosure) will be added h
 <th align="center">Case</th>
 </tr>
 <tr>
-<td align="center"><!-- <img src="docs/images/board.png" width="300"> --><i>Photo coming soon</i></td>
+<td align="center"><img src="docs/images/board.jpg" width="300" alt="Soldered board"></td>
 <td align="center"><!-- <img src="docs/images/case.png" width="300"> --><i>Photo coming soon</i></td>
 </tr>
 </table>
