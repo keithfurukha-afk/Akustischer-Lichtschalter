@@ -30,7 +30,7 @@ A double clap toggles the Philips Hue lights in my room on and off.
 
 The idea came from a simple problem: my HomePod stopped working, so I could no longer switch my lights by voice, and I was too lazy to grab my phone every time just to turn them off.
 
-An ESP32-S3 listens continuously through an INMP441 I²S MEMS microphone, detects claps in software, and sends a local HTTP request to the Hue Bridge over WiFi. No cloud and no app are involved. A status LED shows what the system is doing. The circuit is soldered on a 5 × 7 cm perfboard and runs 24/7 from a USB phone charger.
+An ESP32-S3 listens continuously through an INMP441 I²S MEMS microphone, detects claps in software, and sends a local HTTP request to the Hue Bridge over WiFi. No cloud and no app are involved. A status LED shows what the system is doing. The circuit is soldered on a 9 × 7 cm perfboard and runs 24/7 from a USB phone charger.
 
 A 3D-printed case (enclosure) for the board is planned. The CAD files will be in [`cad/`](cad/), and the design is described in the [design notes](docs/design-notes.md).
 
@@ -69,12 +69,14 @@ A 3D-printed case (enclosure) for the board is planned. The CAD files will be in
 | LED 5 mm | 1 | Status LED |
 | Resistor 1 kΩ | 1 | LED current limit |
 | Electrolytic capacitor 100 µF | 1 | Decoupling for the microphone supply |
-| Perfboard 5 × 7 cm | 1 | |
+| Perfboard 9 × 7 cm | 1 | |
 | Hook-up wire 22 AWG, silicone, tinned copper | ~0.5 m | |
 | USB-C data cable | 1 | Must transfer data to upload code |
 | Philips Hue Bridge + Hue bulbs | 1 + 2 | Already installed in the room |
 
-- Total cost of purchased parts: **€58.95**. The full BOM with links and notes is in [`bom/bom.csv`](bom/bom.csv).
+- Total of all parts purchased: **€58.95** (full packs, e.g. 3 ESP32s for €22.99, plus wire strippers).
+- Estimated cost for this build only: **about €15.77** (one ESP32 at about €7.66, the microphone, and a share of the perfboard, wire and small parts; tools and parts I already owned not counted).
+- The full BOM with links and notes is in [`bom/bom.csv`](bom/bom.csv).
 - The wiring diagram is in [`electronics/`](electronics/).
 
 ## Wiring
