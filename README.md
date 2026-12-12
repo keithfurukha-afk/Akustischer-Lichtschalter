@@ -74,8 +74,8 @@ A 3D-printed case (enclosure) for the board is planned. The CAD files will be in
 | USB-C data cable | 1 | Must transfer data to upload code |
 | Philips Hue Bridge + Hue bulbs | 1 + 2 | Already installed in the room |
 
-- Total of all parts purchased: **€58.95** (full packs, e.g. 3 ESP32s for €22.99, plus wire strippers).
-- Estimated cost for this build only: **about €15.77** (one ESP32 at about €7.66, the microphone, and a share of the perfboard, wire and small parts; tools and parts I already owned not counted).
+- Total of all parts purchased: **about €61.45** (full packs: 3 ESP32s, 3 microphones, 10 perfboards, wire, LEDs, capacitors, plus wire strippers; LED and capacitor pack prices estimated).
+- Estimated cost for this build only: **about €11.08** (1 of 3 ESP32s at €7.66, 1 of 3 microphones at €2.33, 1 of 10 perfboards at €0.80, about 0.5 m of wire, and a few cents for the LED, resistor and capacitor; tools and parts I already owned not counted).
 - The full BOM with links and notes is in [`bom/bom.csv`](bom/bom.csv).
 - The wiring diagram is in [`electronics/`](electronics/).
 
