@@ -1,14 +1,15 @@
-Part,Qty,Notes,Source,Link,Price paid (EUR)
-ESP32-S3-DevKitC-1 N16R8 (pack of 3),1,"Pack of 3, 1 used. N16R8 = 16 MB flash, 8 MB PSRAM. Only the header side with 3V3 is used",Amazon,https://www.amazon.de/dp/B0DBHHDZ88,22.99
-INMP441 I2S microphone,1,"3.3 V only, never 5 V. L/R to GND = left channel. Original listing lost, this is a replacement link",Amazon (Xiwnndk),https://www.amazon.de/dp/B0H754VG5C,6.99
-LED 5 mm,1,"Long leg (+) to the resistor, short leg (-, flat side) to GND",AliExpress,No link,
-Resistor 1 kOhm,1,"Color code brown-black-red-gold. 220-330 Ohm makes the LED brighter",Already owned,,
-Electrolytic capacitor 100 uF,1,"Polarized: + (long leg) to 3V3, stripe (-) to GND. Place close to the mic",AliExpress,No link,
-"Female pin headers 1x40, 2.54 mm (optional)",2,"Optional, not used in this build. Makes the ESP32 and mic removable. Cut 22 pins for the ESP32 and 6 (or 2x3) for the mic. Get standard headers (8.5 mm socket, ~3 mm legs), about EUR 0.35 each",BerryBase,https://www.berrybase.de/en/buchsenleiste-1x-40-polig-rm-2-54-gerade,
-Perfboard 5x7 cm (GTIWUNG),1,"Holes are not connected. Ground rail made from solder bridges or a bare wire",Amazon,https://www.amazon.de/dp/B08X17B1Q9,7.99
-"Hook-up wire 22 AWG, silicone, tinned copper",0.5 m,"About 0.5 m used. Silicone does not melt when soldering. Twist and tin the ends before soldering",Amazon,https://www.amazon.de/dp/B0F892PSQK,11.99
-Wire strippers 22-30 AWG,1,"Tool. Use the 22 AWG hole for the hook-up wire",Amazon,https://www.amazon.de/dp/B07D25N45F,8.99
-USB-C data cable (any),1,"Needs to be a data-transmitting cable, not charge-only, or the PC can't upload code. For permanent use, plug into any 5 V / 1 A phone charger",Already owned,,
-Philips Hue Bridge,1,"Must be on the same home network as the ESP32 (2.4 GHz WiFi). Press its button once during setup to get the API key",Already owned,,
-Philips Hue bulbs,2,"Both in the Hue room ""keths room"". Any Hue bulbs connected to the bridge work",Already owned,,
-Total,,,,,58.95
+Part,Qty,Notes,Source,Link,Price paid (EUR),Est. cost for this build (EUR)
+ESP32-S3-DevKitC-1 N16R8 (pack of 3),1,"Pack of 3, 1 used. N16R8 = 16 MB flash, 8 MB PSRAM. Only the header side with 3V3 is used",Amazon,https://www.amazon.de/dp/B0DBHHDZ88,22.99,7.66
+INMP441 I2S microphone,1,"3.3 V only, never 5 V. L/R to GND = left channel. Original listing lost, this is a replacement link",Amazon (Xiwnndk),https://www.amazon.de/dp/B0H754VG5C,6.99,6.99
+LED 5 mm,1,"Long leg (+) to the resistor, short leg (-, flat side) to GND",AliExpress,No link,,0.05
+Resistor 1 kOhm,1,"Color code brown-black-red-gold. 220-330 Ohm makes the LED brighter",Already owned,,,0.02
+Electrolytic capacitor 100 uF,1,"Polarized: + (long leg) to 3V3, stripe (-) to GND. Place close to the mic",AliExpress,No link,,0.05
+"Female pin headers 1x40, 2.54 mm (optional)",2,"Optional, not used in this build. Makes the ESP32 and mic removable. Cut 22 pins for the ESP32 and 6 (or 2x3) for the mic. Get standard headers (8.5 mm socket, ~3 mm legs), about EUR 0.35 each",BerryBase,https://www.berrybase.de/en/buchsenleiste-1x-40-polig-rm-2-54-gerade,,0.00
+Perfboard 9x7 cm (GTIWUNG),1,"Holes are not connected. Ground rail made from solder bridges or a bare wire",Amazon,https://www.amazon.de/dp/B08X17B1Q9,7.99,0.80
+"Hook-up wire 22 AWG, silicone, tinned copper",0.5 m,"About 0.5 m used. Silicone does not melt when soldering. Twist and tin the ends before soldering",Amazon,https://www.amazon.de/dp/B0F892PSQK,11.99,0.20
+Wire strippers 22-30 AWG,1,"Tool. Use the 22 AWG hole for the hook-up wire",Amazon,https://www.amazon.de/dp/B07D25N45F,8.99,0.00
+USB-C data cable (any),1,"Needs to be a data-transmitting cable, not charge-only, or the PC can't upload code. For permanent use, plug into any 5 V / 1 A phone charger",Already owned,,,0.00
+Philips Hue Bridge,1,"Must be on the same home network as the ESP32 (2.4 GHz WiFi). Press its button once during setup to get the API key",Already owned,,,0.00
+Philips Hue bulbs,2,"Both in the Hue room ""keths room"". Any Hue bulbs connected to the bridge work",Already owned,,,0.00
+Total purchased (full packs and tools),,"Everything bought for this build at pack prices. LED and capacitor prices not recorded",,,58.95,
+Total for this build (estimate),,"Only the parts used: 1 of 3 ESP32s (22.99 / 3), share of the perfboard pack and wire, a few cents each for LED, resistor and capacitor. Tools and already owned items not counted",,,,15.77
