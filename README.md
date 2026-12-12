@@ -13,7 +13,7 @@ The soldered board is shown below. A photo of the 3D-printed case (enclosure) wi
 <th align="center">Case</th>
 </tr>
 <tr>
-<td align="center"><img src="docs/images/board.jpg" width="300" alt="Soldered board"></td>
+<td align="center"><img src="docs/images/board.jpg" width="380" alt="Soldered board"></td>
 <td align="center"><!-- <img src="docs/images/case.png" width="300"> --><i>Photo coming soon</i></td>
 </tr>
 </table>
