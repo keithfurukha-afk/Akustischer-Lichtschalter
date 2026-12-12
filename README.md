@@ -28,6 +28,8 @@ Demo video: *YouTube link coming soon*
 
 A double clap toggles the Philips Hue lights in my room on and off.
 
+The idea came from a simple problem: my HomePod stopped working, so I could no longer switch my lights by voice, and I was too lazy to grab my phone every time just to turn them off.
+
 An ESP32-S3 listens continuously through an INMP441 I²S MEMS microphone, detects claps in software, and sends a local HTTP request to the Hue Bridge over WiFi. No cloud and no app are involved. A status LED shows what the system is doing. The circuit is soldered on a 5 × 7 cm perfboard and runs 24/7 from a USB phone charger.
 
 A 3D-printed case (enclosure) for the board is planned. The CAD files will be in [`cad/`](cad/), and the design is described in the [design notes](docs/design-notes.md).
@@ -153,15 +155,6 @@ Print the case from the files in [`cad/`](cad/) (to be added) and mount the boar
 | Double flash | Lights switched |
 | Triple flash | Hue request failed |
 | Fast blinking (continuous) | Error, see Serial Monitor |
-
-## Problems and lessons learned
-
-- The Serial Monitor output was unreadable. The ESP32-S3 has two USB ports, and the "USB CDC On Boot" setting must match the port in use.
-- WiFi didn't connect at first. The router (FRITZ!Box) had to allow new WiFi devices, with the 2.4 GHz band enabled and WPA2 or WPA2/WPA3 encryption.
-- The pin headers didn't fit. The first female headers were stacking headers with 11 mm legs and too little socket depth, so the board was soldered without sockets. Standard headers (8.5 mm socket, ~3 mm legs) are listed in the BOM as an optional alternative.
-- The board stopped connecting to the PC. Download mode (hold BOOT, press RESET, release BOOT) and a data-capable USB cable (the first one could only charge) fixed it.
-
-The full list of problems and design decisions is in [`docs/design-notes.md`](docs/design-notes.md).
 
 ## Next steps
 
