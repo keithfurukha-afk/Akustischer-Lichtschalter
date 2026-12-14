@@ -50,7 +50,7 @@ The board sits in a 3D-printed case (enclosure) made of a body and a screw-on li
 .
 ├── bom/                    bill of materials (bom.csv)
 ├── cad/                    STL files for the 3D-printed case
-│   ├── case_body.stl       case body
+│   ├── case_body 1.stl     case body
 │   └── case_lid.stl        case lid
 ├── docs/                   design notes (design-notes.md)
 │   └── images/             photos of the board and the case
@@ -149,7 +149,7 @@ Print the two parts from [`cad/`](cad/):
 
 | File | Part | Size (L × W × H) |
 |---|---|---|
-| [`case_body.stl`](cad/case_body.stl) | Body | 106 × 86 × 30.2 mm |
+| [`case_body 1.stl`](cad/case_body%201.stl) | Body | 106 × 86 × 30.2 mm |
 | [`case_lid.stl`](cad/case_lid.stl) | Lid | 106 × 86 × 6 mm |
 
 The perfboard is screwed onto four standoffs inside the body, and the lid is fastened with four screws in the corners. The opening in the side wall is for the USB cable. See the [design notes](docs/design-notes.md) for details.
