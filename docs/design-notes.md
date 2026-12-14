@@ -59,8 +59,12 @@ Edges are designed for smooth printing:
 | Standoff bases | 0.75 mm fillet | Stronger standoffs |
 | Tops of the screw holes | 0.3 mm chamfer | Guides the screw in and stops the edge from cracking |
 
-### USB-C slot
-A **30 × 12 mm slot** in the front wall for the USB-C cable. It starts at the centre line of the standoffs on the ESP32 side and runs towards the middle, so both USB-C ports of the DevKit can be reached. The bottom of the slot is level with the top of the standoffs.
+### USB-C notch
+A **30 × 12 mm notch** in the front wall for the USB-C cable. It starts at the centre line of the standoffs on the ESP32 side and runs towards the middle, so both USB-C ports of the DevKit can be reached. The bottom of the notch is level with the top of the standoffs, and the notch runs up to the top edge of the body.
+
+I made it a **notch instead of a closed slot on purpose**:
+- **No sag:** a closed slot would need a 30 mm bridge over its top edge, which tends to sag when printed. A notch is open at the top, so the body prints without any bridge.
+- **Still a tight opening:** the top of the notch is exactly where the lid sits. When the lid is screwed on, its rim closes the notch, so the closed case still has a snug 30 × 12 mm opening around the cable.
 
 ### LED hole
 A **Ø5.2 mm hole** in the lid, directly above the status LED, so the LED can be seen from outside. The 5 mm LED body fits into the hole and its rim stops it, so the LED can also be pushed up to sit flush.
