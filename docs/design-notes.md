@@ -4,7 +4,7 @@ ESP32-S3 clap switch that toggles Philips Hue lights, built on a 9 × 7 cm perfb
 
 **Main components:** ESP32-S3-DevKitC-1 N16R8, INMP441 I²S MEMS microphone, 5 mm status LED with 1 kΩ resistor, 100 µF capacitor, GTIWUNG 9 × 7 cm perfboard, USB-C cable to a phone charger.
 
-**CAD files:** [`cad/`](../cad/): `case_body.step`/`.stl`, `case_lid.step`/`.stl`, and the parametric model `clap_switch_case.py` (CadQuery). All dimensions below are parameters at the top of the script.
+**CAD files:** [`cad/`](../cad/): `case_body.step`/`.stl` and `case_lid.step`/`.stl`.
 
 ---
 
