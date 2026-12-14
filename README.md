@@ -4,7 +4,7 @@
 
 ## Finished Project
 
-The soldered board is shown below. A photo of the 3D-printed case (enclosure) will be added once it is printed.
+The soldered board is shown below. The 3D-printed case (enclosure) is designed and its files are in [`cad/`](cad/); a photo will be added once it is printed.
 
 <div align="center">
 <table>
@@ -32,7 +32,7 @@ The idea came from a simple problem: my HomePod stopped working, so I could no l
 
 An ESP32-S3 listens continuously through an INMP441 I²S MEMS microphone, detects claps in software, and sends a local HTTP request to the Hue Bridge over WiFi. No cloud and no app are involved. A status LED shows what the system is doing. The circuit is soldered on a 9 × 7 cm perfboard and runs 24/7 from a USB phone charger.
 
-A 3D-printed case (enclosure) for the board is planned. The CAD files will be in [`cad/`](cad/), and the design is described in the [design notes](docs/design-notes.md).
+The board sits in a 3D-printed case (enclosure) made of a body and a screw-on lid. The print files are in [`cad/`](cad/), and the design is described in the [design notes](docs/design-notes.md).
 
 ## Features
 
@@ -49,7 +49,9 @@ A 3D-printed case (enclosure) for the board is planned. The CAD files will be in
 ```
 .
 ├── bom/                    bill of materials (bom.csv)
-├── cad/                    CAD files for the 3D-printed case (enclosure, to be added)
+├── cad/                    STL files for the 3D-printed case
+│   ├── case_body.stl       case body
+│   └── case_lid.stl        case lid
 ├── docs/                   design notes (design-notes.md)
 │   └── images/             photos of the board and the case
 ├── electronics/            wiring diagram (wiring_diagramm.png)
@@ -143,7 +145,14 @@ Upload the program and open the Serial Monitor. When asked, press the button on 
 The program lists all rooms on the bridge, selects the configured one, and blinks once when it is ready. Double clap to toggle the lights.
 
 ### 5. Case (enclosure)
-Print the case from the files in [`cad/`](cad/) (to be added) and mount the board inside. See the [design notes](docs/design-notes.md) for details.
+Print the two parts from [`cad/`](cad/):
+
+| File | Part | Size (L × W × H) |
+|---|---|---|
+| [`case_body.stl`](cad/case_body.stl) | Body | 106 × 86 × 30.2 mm |
+| [`case_lid.stl`](cad/case_lid.stl) | Lid | 106 × 86 × 6 mm |
+
+The perfboard is screwed onto four standoffs inside the body, and the lid is fastened with four screws in the corners. The opening in the side wall is for the USB cable. See the [design notes](docs/design-notes.md) for details.
 
 **Security:** never commit your real WiFi password or Hue API key. Keep placeholders in the public code, or move them to a `secrets.h` that is listed in `.gitignore`.
 
@@ -160,7 +169,7 @@ Print the case from the files in [`cad/`](cad/) (to be added) and mount the boar
 
 ## Next steps
 
-- A 3D-printed case (enclosure) with an opening for the microphone. The CAD files will be in the [`cad/`](cad/) folder, and the design is described in the [design notes](docs/design-notes.md).
+- Print the case from the files in [`cad/`](cad/) and mount the board inside.
 - Photos of the finished board and the case in [`docs/images/`](docs/images/) (the wiring diagram is already in [`electronics/`](electronics/)).
 - Demo video on YouTube.
 
